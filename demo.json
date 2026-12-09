@@ -1,0 +1,11 @@
+{
+  "source": {"nightMode":"string","fontScale":"integer","density":"string","tipsSeen":"boolean"},
+  "target": {
+    "darkMode":{"type":"boolean","required":true},
+    "fontScale":{"type":"integer"},
+    "density":{"type":"string"},
+    "animations":{"type":"boolean","default":true}
+  },
+  "settings":{"nightMode":"true","fontScale":110,"density":"compact","tipsSeen":true},
+  "rules":{"nightMode":{"to":"darkMode","convert":true},"tipsSeen":{"drop":true}}
+}
